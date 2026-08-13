@@ -1,0 +1,8 @@
+[package]
+name = "llt"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+description = "文学创作辅助工具"
+
+[dependencies]
